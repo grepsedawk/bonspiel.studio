@@ -29,7 +29,7 @@
     "browser-sync": "^2.27.10",
     "prettier": "^2.7.1",
     "resolve-url-loader": "5.0.0",
-    "tailwindcss-font-inter": "^3.0.1",
+    "tailwindcss-font-inter": "^4.0.0",
     "typescript": "^4.8.4"
   }
 }
